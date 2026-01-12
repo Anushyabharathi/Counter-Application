@@ -1,0 +1,152 @@
+:root {
+  --bg: #f3f6ff;
+  --card: #ffffff;
+  --text: #1e293b;
+  --primary: #4f46e5;
+  --danger: #ef4444;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #f8fafc;
+  --primary: #22c55e;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.dark-toggle {
+  position: fixed;
+  top: 25px;
+  left: 25px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+}
+
+.main-container {
+  padding: 90px 20px 40px;
+  text-align: center;
+}
+
+.add-btn {
+  padding: 12px 18px;
+  background: linear-gradient(135deg, var(--primary), #6366f1);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.empty-msg {
+  font-size: 18px;
+  opacity: 0.7;
+  margin-top: 40px;
+}
+
+.counters {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  transition: all 0.4s ease;
+}
+
+.counters.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  min-height: auto;
+}
+
+.counter-card {
+  background: var(--card);
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+  max-width: 360px;
+  width: 100%;
+}
+
+.counter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  background: var(--danger);
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.counter-value {
+  font-size: 56px;
+  font-weight: bold;
+  text-align: center;
+  margin: 20px 0;
+  transition: transform 0.2s, color 0.3s;
+}
+
+.controls, .extras {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.controls button,
+.extras button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+}
+
+.extras input {
+  width: 70px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.history-container {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--card);
+  padding: 12px 16px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  text-align: center;
+  width: 320px;
+}
+
+.history-container h4 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+#historyLog {
+  font-size: 13px;
+}

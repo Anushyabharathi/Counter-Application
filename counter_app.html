@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multi Counter Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button class="dark-toggle" onclick="toggleDark()">Dark</button>
+    <div class="main-container">
+        <button class="add-btn" onclick="addCounter()">Add Counter</button>
+    <div class="empty-msg" id="emptyMsg">
+            You have not created any counter. Click <b>Add Counter</b> to create one.
+        </div>
+        <div class="counters" id="counters"></div>
+    </div>
+    <div class="history-container">
+        <h4>Recent Activity</h4>
+        <div id="historyLog"></div>
+    </div>
+    <script src="counter.js"></script>
+</body>
+</html>
